@@ -1,0 +1,18 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Matplotlib / OS noise
+.mplcache/
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/

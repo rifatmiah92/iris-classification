@@ -1,0 +1,26 @@
+[
+  {
+    "Model": "Logistic Regression",
+    "Test Accuracy": 0.9333,
+    "Precision (Macro)": 0.9333,
+    "Recall (Macro)": 0.9333,
+    "F1-Score (Macro)": 0.9333,
+    "Precision (Weighted)": 0.9333,
+    "Recall (Weighted)": 0.9333,
+    "F1-Score (Weighted)": 0.9333,
+    "5-Fold CV Mean Acc": 0.9583,
+    "5-Fold CV Std": 0.0264
+  },
+  {
+    "Model": "Decision Tree",
+    "Test Accuracy": 0.9333,
+    "Precision (Macro)": 0.9333,
+    "Recall (Macro)": 0.9333,
+    "F1-Score (Macro)": 0.9333,
+    "Precision (Weighted)": 0.9333,
+    "Recall (Weighted)": 0.9333,
+    "F1-Score (Weighted)": 0.9333,
+    "5-Fold CV Mean Acc": 0.95,
+    "5-Fold CV Std": 0.0167
+  }
+]
